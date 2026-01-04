@@ -1,0 +1,22 @@
+parsnip_harvest:
+  day: 6
+  key: "@"
+  farming_level: 1
+  fertilizer_level: 0
+
+scan_range:
+  x_min: -6
+  x_max: 6
+  y_min: -1
+  y_max: 6
+
+target_harvests:
+  - day: 26
+    key: "6"
+    farming_level: 1
+    fertilizer_level: 1
+
+  - day: 27
+    key: "7"
+    farming_level: 1
+    fertilizer_level: 1
